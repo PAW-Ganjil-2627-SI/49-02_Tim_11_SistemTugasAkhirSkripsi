@@ -74,4 +74,8 @@ Route::middleware('auth')->group(function () {
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');
 });
 
+Route::get('/api/mahasiswa', function () {
+    return \App\Models\Mahasiswa::all();
+});
+
 require __DIR__.'/auth.php';
